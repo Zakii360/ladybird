@@ -23,6 +23,7 @@ static auto const& s_builtin_search_engines = *new auto(to_array<SearchEngine>({
     { "Startpage"_string, "https://startpage.com/search?q=%s"_string, "https://www.startpage.com/osuggestions?q=%s"_string },
     { "Yahoo"_string, "https://search.yahoo.com/search?p=%s"_string, "https://search.yahoo.com/sugg/gossip/gossip-us-ura/?output=fxjson&command=%s"_string },
     { "Yandex"_string, "https://yandex.com/search/?text=%s"_string, "https://suggest.yandex.com/suggest-ff.cgi?part=%s&uil=en&v=3"_string },
+    { "360"_string, "https://360-search.com/search?q=%s"_string },
 }));
 
 ReadonlySpan<SearchEngine> builtin_search_engines()
